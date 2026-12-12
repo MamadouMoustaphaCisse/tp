@@ -32,7 +32,7 @@ $date=$_POST["date"];
 $email=$_POST["email"];
 $filiere=$_POST["filiere_id"];
 $niveaux=$_POST["niveau_id"];
-$sql="INSERT INTO etudiants (nom,prenom,date,email,filiere_id,niveau_id) values ('$nom','$prenom','$date','$email','$filiere','$niveaux')";
+$sql="INSERT INTO etudiants (nom,prenom,date,email,filiere_id,niveaux_id) values ('$nom','$prenom','$date','$email','$filiere','$niveaux')";
 if(mysqli_query($connexion,$sql)){
     echo "<br>";
     echo "etudiants ajouter avec succes matricule: " .mysqli_insert_id($connexion) ;
